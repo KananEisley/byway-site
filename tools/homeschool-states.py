@@ -44,6 +44,33 @@ state(
 )
 
 state(
+    name="Colorado", slug="colorado",
+    summary="A notice 14 days before starting and every year, 172 days, and a test or evaluation in grades 3, 5, 7, 9 and 11.",
+    desc="Colorado's home-based education law in plain words: the yearly notice, 172 days of about four hours, the subjects, records kept for good, and the test or evaluation in grades 3, 5, 7, 9 and 11.",
+    lede="Colorado asks for a notice each year, records you keep for good, and a test or evaluation every other year. Here is what the law asks, in plain words, and how to keep it without a binder.",
+    law=[
+        ("Who can teach", "<p>A parent or guardian, or an adult relative the parent chooses. No teaching license is needed.</p>"),
+        ("Notice", "<p>A written notice to <strong>a school district in Colorado</strong> (any district) <strong>14 days before</strong> you start, and <strong>every year after</strong> while you continue. It gives only each child's <strong>name, age, place of residence and number of hours of attendance</strong>. It isn't needed until your child is 6, or after they're 16. A child who was habitually truant in their last six months at school needs a written description of the curriculum sent with the notice.</p>"),
+        ("Time", "<p><strong>At least 172 days</strong> of instruction a year, averaging <strong>four instructional hours a day</strong>.</p>"),
+        ("Subjects", "<p>At least <strong>reading, writing and speaking, mathematics, history, civics, literature, science</strong>, and regular instruction in <strong>the Constitution of the United States</strong>.</p>"),
+        ("Records", "<p>You keep your child's records <strong>for good</strong>, including <strong>attendance</strong>, <strong>test and evaluation results</strong> and <strong>immunization records</strong>. The district that received your notice can ask to see them, with 14 days' written notice, only if its superintendent has probable cause to believe the program isn't following the law.</p>"),
+        ("Testing or evaluation", "<p>In <strong>grades 3, 5, 7, 9 and 11</strong>, either a <strong>nationally standardized achievement test</strong>, or an evaluation of your child's progress by a <strong>qualified person</strong> you choose: a licensed teacher, a teacher at an independent or parochial school, a licensed psychologist, or someone with a graduate degree in education. Send the results to the district that received your notice, or to an independent or parochial school in Colorado (then tell the district its name).</p>"),
+        ("If there's a concern", "<p>A composite test score <strong>above the 13th percentile</strong> keeps the exemption. At or below it, your child is first given the chance to retest (another version of the test, or another approved test you choose); if the score stays there, or an evaluation shows your child isn't making sufficient progress for their ability, the district requires them to attend a school until the next testing period.</p>"),
+        ("Returning to school", "<p>The district may test your child to place them in the right grade, with your consent, and accepts your transcripts for credit unless its testing doesn't bear them out.</p>"),
+    ],
+    app=[
+        "<strong>Days and hours:</strong> any day with work logged counts as a day of school, and time noted on work and reading adds up by subject; the attendance PDF shows the year's days and hours, for the 172 days and for your notice.",
+        "<strong>Records for good:</strong> everything is kept as PDFs and plain files in your own iCloud Drive, year after year, not in an account that could go away.",
+        "<strong>Test and evaluation results:</strong> scan them in as an assignment, so they're kept with the year.",
+        "<strong>For a qualified person:</strong> the year-end portfolio puts the year in one PDF, with attendance, the reading list, every assignment by subject and your observations.",
+        "<strong>Transcripts:</strong> from 7th grade, courses, credits and grades make a one-page transcript with the GPA.",
+    ],
+    sources=[
+        ("C.R.S. 22-33-104.5, Home-based education, as reprinted (unofficially) by the Colorado Department of Education", "https://ed.cde.state.co.us/choice/homeschool-law"),
+    ],
+)
+
+state(
     name="Florida", slug="florida",
     summary="A notice within 30 days, a portfolio kept two years, and an evaluation filed every year.",
     desc="Florida's home education law in plain words: the notice of intent, the portfolio kept for two years, and the annual educational evaluation filed with the superintendent.",
