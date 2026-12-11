@@ -238,8 +238,9 @@ state(
     ],
 )
 
-# Department pages that couldn't be opened to check on CHECKED; the statutes are linked instead.
-UNCHECKED = ("education.ohio.gov", "marylandpublicschools.org", "ospi.k12.wa.us", "doa.nc.gov", "michigan.gov", "doe.virginia.gov", "fldoe.org")
+# Department pages that turn away automated browsers, so they couldn't be checked on CHECKED;
+# the statutes are linked instead. (Maryland's now lives at msde.maryland.gov.)
+UNCHECKED = ("marylandpublicschools.org", "doe.virginia.gov", "fldoe.org")
 for s_ in STATES:
     s_["sources"] = [x for x in s_["sources"] if not any(h in x[1] for h in UNCHECKED)]
 STATES.sort(key=lambda s: s["name"])
