@@ -9,6 +9,7 @@ no scripts:
   for the app icons (256 px).
 - `lens/`, `scanner/`, `homeschool/` (Homeschool Made Easy), `rory-bears/`, `civil-war/` (Civil War: Blue and Grey): each app's page, with its privacy policy
   (`privacy/`) and help (`support/`), linked from the App Store.
+- `homeschool/states/`: what each state's homeschool law asks, in plain words, and how Homeschool Made Easy keeps it (a hub and a page per state; each checked against the statute, with the date it was checked; update the date when a page is checked again). Written by `tools/homeschool-states.py` (`python3 tools/homeschool-states.py homeschool/states`): change the facts there, not in the HTML.
 - `rory-babies/`, `rory-nutcrackers/`: forward to `rory-bears/`; both games became part
   of Rory Bears 2.0 (December 2026) and were never released on their own.
 - `byway/`: the Byway browser's page (the browser keeps its name until its own
