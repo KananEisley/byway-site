@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Model Recipe: Help</title>
+  <meta name="description" content="Help with Model Recipe, and how to reach us.">
+  <link rel="stylesheet" href="/doc.css">
+  <link rel="icon" href="/images/model-recipe-icon.png">
+</head>
+<body>
+  <main>
+    <p class="back"><a href="/model-recipe/">← Model Recipe</a></p>
+    <h1>Model Recipe: Help</h1>
+    <p class="lede">Build a small language model of your own, in twelve steps, on your iPhone, iPad or Mac.</p>
+
+    <h2>Get in touch</h2>
+    <p>Write to <a href="mailto:jgiampa@kananunlimited.com">jgiampa@kananunlimited.com</a>. A person reads every message.</p>
+
+    <h2>Getting started</h2>
+    <p>The app opens on the recipe: twelve steps in four groups, each ticked once it's done. Tap <strong>Start with step 1</strong>, and after that <strong>Carry on with step …</strong> takes you to the next one. Each step explains one part of how a language model works, shows its formula with your own model's numbers, and gives you something to try. Tap <strong>Done</strong> at the bottom to move on.</p>
+
+    <h2>Choosing what it learns from</h2>
+    <p>In step 1, choose <strong>Books</strong> or <strong>Your own text</strong>.</p>
+    <ul>
+      <li><strong>Books:</strong> the app's library has 500 classic books, all in the public domain, most read first. Choose a shelf (<em>Alice alone</em>, the first 10, 50 or 100, or all of them), or tick books one by one in the list, which you can search. Then tap <strong>Use These Books</strong>.</li>
+      <li><strong>Your own text:</strong> type or paste it, or tap <strong>Choose a File…</strong> for a plain text file, then <strong>Use This Text</strong>. It needs at least 3,000 characters, and a whole book's worth works best.</li>
+    </ul>
+    <p>More text makes a better model. A model trained on one short book soon learns it by heart; one trained on many books learns to write more like English.</p>
+
+    <h2>Building the tokenizer</h2>
+    <p>In step 2, choose byte pairs or characters, and how many tokens, then tap <strong>Build the Tokenizer</strong>. With many books this takes a little while; a bar shows how far it's got. Type something below to see how it's cut into tokens.</p>
+
+    <h2>Training</h2>
+    <p>In step 7, choose the number of steps, the batch size and the learning rate; the step says how long it would take at your device's speed so far. In step 8, tap <strong>Start Training</strong>. The chart shows the loss falling, and below it is what the model writes now. Tap <strong>Pause</strong> whenever you like: what it's learned is kept, and <strong>Carry On Training</strong> picks up where it left off. <strong>Start Again</strong> goes back to random numbers.</p>
+    <p>Keep the app on screen while it trains. On iPhone and iPad, training pauses if you leave the app, as iOS stops apps that aren't on screen; the screen is kept awake while it trains. On a Mac it carries on behind other windows.</p>
+
+    <h2>Letting it write</h2>
+    <p>In step 10, type the start of something, set the temperature, and tap <strong>Write</strong>. A low temperature picks the likeliest tokens; a high one takes more chances.</p>
+
+    <h2>Questions it gets</h2>
+    <ul>
+      <li><strong>Why does my model write nonsense?</strong> A small model trained for a short while writes fragments of words, then words, then sentences. Train for more steps, and on more books, and it gets better. Step 9 shows whether it's still learning or has started learning the text by heart.</li>
+      <li><strong>Why won't it answer my question?</strong> It learned only to carry on text in the style of what it read, not to answer. Step 11 shows what a model needs to learn to hold a conversation.</li>
+      <li><strong>Can I change the books or the size later?</strong> Yes. Changing the text or the tokenizer starts the model over, as it has to learn from the new text; the app asks first. Changing the size starts training over.</li>
+      <li><strong>Which Macs does it run on?</strong> Macs with Apple silicon (M1 or later), as the training uses their graphics processor.</li>
+    </ul>
+
+    <footer>Model Recipe is made by KananEisley.</footer>
+  </main>
+</body>
+</html>
